@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Полдень: календарь для Windows</title>
+<meta name="description" content="Календарь для Windows. Обменивается событиями и задачами с Google Календарём и Google Задачами, а данные хранит на вашем компьютере.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt=""><span>Полдень</span></a>
+    <nav><a href="privacy.html">Конфиденциальность</a> <a href="#english" lang="en">In English</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Календарь для Windows</h1>
+    <p class="lead">События и задачи в одном окне. «Полдень» работает сам по себе, а если подключить аккаунт Google, обменивается с ним событиями и задачами: изменения в приложении появляются в Google Календаре и Google Задачах, и наоборот.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <picture>
+        <source srcset="week-dark.png" media="(prefers-color-scheme: dark)">
+        <img class="shot" src="week-light.png" width="1360" height="860" alt="Окно «Полдня»: неделя с событиями, слева маленький месяц и список календарей. События на снимке вымышленные.">
+      </picture>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap text">
+      <h2>Что умеет</h2>
+      <ul>
+        <li>Показывает день, неделю, месяц, год и расписание списком.</li>
+        <li>Создаёт события с повторами, гостями, местом, ссылкой на встречу и заметками.</li>
+        <li>Ведёт задачи со сроками, подзадачами и повторами.</li>
+        <li>Напоминает о событиях и задачах уведомлениями Windows.</li>
+        <li>Находит свободное время для встречи и считает, на что ушла неделя.</li>
+        <li>Добавляет праздники и календари по ссылке, а события из других календарей загружает из файлов <code>.ics</code>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap text">
+      <h2>Зачем нужен доступ к Google</h2>
+      <p>Подключать Google необязательно. Если вы решите это сделать, «Полдень» попросит такой доступ:</p>
+      <table>
+        <tr><th scope="row">Адрес почты</th><td>Чтобы показать, какой аккаунт подключён, и не смешать календари разных аккаунтов.</td></tr>
+        <tr><th scope="row">Google Календарь</th><td>Чтобы показывать ваши календари и события, отправлять в Google то, что вы создали, изменили или удалили, настраивать общий доступ и находить свободное время коллег.</td></tr>
+        <tr><th scope="row">Google Задачи</th><td>Чтобы показывать ваши списки и задачи и отправлять ваши изменения. Этот доступ можно не давать.</td></tr>
+      </table>
+      <p>«Полдень» отправляет в Google ваши правки и служебные пометки к ним, например точный цвет события. Сам он меняет там только повторяющиеся задачи: ставит срок следующего раза.</p>
+      <p>Гости увидят ваши изменения в своих календарях, а письма им уходят, только если вы это подтвердили. Ваш ответ на приглашение организатор получает сразу.</p>
+      <p>Не всё помещается в Google. Например, время, повтор и крайний срок задач, гости без почты и вложения, добавленные в «Полдне», остаются только на вашем компьютере.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap text">
+      <h2>Где хранятся данные</h2>
+      <p>На вашем компьютере, а подключённые календари и задачи ещё и в Google. У «Полдня» нет своего сервера: приложение связывается с Google напрямую, и разработчик ваших данных не получает. Отключить аккаунт можно в любой момент в настройках.</p>
+      <p><a href="privacy.html">Как «Полдень» обращается с данными</a></p>
+    </div>
+  </section>
+
+  <section id="english" lang="en">
+    <div class="wrap text">
+      <h2>In English</h2>
+      <p>Poluden (<span lang="ru">«Полдень»</span>, “noon”) is a calendar app for Windows. It keeps your events and tasks in one window and works on its own. The app's interface is in Russian.</p>
+      <ul>
+        <li>Shows a day, week, month, year or agenda view.</li>
+        <li>Creates events with repeats, guests, a location, a meeting link and notes.</li>
+        <li>Manages tasks with due dates, subtasks and repeats.</li>
+        <li>Reminds you about events and tasks with Windows notifications.</li>
+        <li>Finds free time for a meeting and shows how your week was spent.</li>
+        <li>Adds holidays and calendars by link, and loads events from <code>.ics</code> files.</li>
+      </ul>
+      <h3>Why it asks for access to Google</h3>
+      <p>Connecting a Google account is optional. If you connect one, changes you make in the app appear in Google Calendar and Google Tasks, and the other way round. Poluden asks for:</p>
+      <table>
+        <tr><th scope="row">Email address</th><td>To show which account is connected and to keep calendars of different accounts apart.</td></tr>
+        <tr><th scope="row">Google Calendar</th><td>To show your calendars and events, to send to Google what you create, change or delete, to manage calendar sharing, and to find times when your colleagues are free.</td></tr>
+        <tr><th scope="row">Google Tasks</th><td>To show your task lists and tasks and to send your changes. You can decline this access.</td></tr>
+      </table>
+      <p>Poluden sends your changes to Google together with its own marks, such as the exact color of an event. The only thing it changes there by itself is repeating tasks: it sets the next due date.</p>
+      <p>Guests see your changes in their calendars, but they are emailed only if you confirm it. Your reply to an invitation goes to the organizer right away.</p>
+      <p>Some details have no place in Google. For example, a task's time, repetition and deadline, guests without an email address and attachments added in Poluden stay only on your computer.</p>
+      <h3>Where the data is stored</h3>
+      <p>On your computer, and for connected calendars and tasks also in Google. Poluden has no server of its own: it connects to Google directly, and the developer does not receive your data. You can disconnect the account at any time in the settings.</p>
+      <p><a href="privacy.html#en">Privacy policy in English</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="privacy.html">Политика конфиденциальности</a></p>
+    <p>Связаться с разработчиком: <a href="mailto:v.ioncev@xdevs.ltd">v.ioncev@xdevs.ltd</a></p>
+    <p>«Полдень» — самостоятельное приложение, его делает не Google. Google Календарь и Google Задачи — сервисы Google LLC.</p>
+    <p lang="en">Poluden is an independent app. It is not made or endorsed by Google.</p>
+  </div>
+</footer>
+
+</body>
+</html>

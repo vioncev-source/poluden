@@ -1,0 +1,83 @@
+/* Страница «Полдня»: те же цвета и шрифты, что в приложении. */
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#e9eff0, #121a1d);
+  --sheet: light-dark(#fbfdfd, #1a2428);
+  --ink: light-dark(#16272d, #e3ecee);
+  --ink-2: light-dark(#41555c, #afbfc4);
+  --line: light-dark(#dce4e6, #29363b);
+  --line-2: light-dark(#b9c8cc, #43555c);
+  --sun: light-dark(#f4ab1f, #f3b23c);
+  --link: light-dark(#0b6b7b, #72cbd9);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+}
+
+a { color: var(--link); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+
+h1, h2, h3, .brand {
+  font-family: Bahnschrift, "DIN Alternate", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 3.25rem); }
+h2 { margin: 0 0 1rem; font-size: 1.5rem; }
+h3 { margin: 1.75rem 0 0.5rem; font-size: 1.125rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.4rem; }
+code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 0.92em; overflow-wrap: anywhere; }
+
+.wrap { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+.text, .wrap.text > * { max-width: 44rem; }
+.wrap.text { max-width: none; }
+
+/* Полуденная линия: на ней стоит солнце, под ней начинается страница. */
+.top { padding: 1.5rem 0 0; border-bottom: 2px solid var(--sun); }
+.top .wrap { display: flex; align-items: end; justify-content: space-between; gap: 1rem; }
+.brand { display: inline-flex; align-items: end; gap: 0.6rem; color: inherit; font-size: 1.25rem; text-decoration: none; }
+.brand img { display: block; width: 2.5rem; height: 2.5rem; margin-bottom: 0.5rem; }
+.brand span { padding-bottom: 0.75rem; }
+.top nav { display: flex; flex-wrap: wrap; justify-content: end; gap: 0 1.25rem; padding-bottom: 0.75rem; font-size: 0.9375rem; }
+
+.hero { padding: clamp(2.5rem, 7vw, 4.5rem) 0 2.5rem; }
+.lead { max-width: 40rem; margin: 1.25rem 0 0; color: var(--ink-2); font-size: 1.1875rem; }
+.shot { display: block; width: 100%; height: auto; border: 1px solid var(--line-2); border-radius: 12px; }
+
+section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+.hero + section { border-top: 0; padding-top: 0; }
+
+table { width: 100%; margin-bottom: 1rem; border-collapse: collapse; }
+th, td { padding: 0.75rem 1rem 0.75rem 0; border-top: 1px solid var(--line-2); text-align: left; vertical-align: top; }
+th { width: 13rem; font-weight: 600; }
+
+main.doc { padding: 2.5rem 0 1rem; }
+main.doc h2 { margin-top: 2.5rem; }
+.stamp { color: var(--ink-2); }
+#en { margin-top: 3.5rem; border-top: 2px solid var(--sun); }
+#en h2 { margin-top: 2rem; }
+
+footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 0.9375rem; }
+footer p { margin-bottom: 0.5rem; }
+
+@media (max-width: 40rem) {
+  table, tbody, tr, th, td { display: block; width: auto; }
+  th { padding-bottom: 0; }
+  td { padding-top: 0.25rem; border-top: 0; }
+}
+
+/* Длинное слово в заголовке политики на самом узком экране. */
+@media (max-width: 24rem) {
+  h1 { font-size: 1.625rem; }
+}
