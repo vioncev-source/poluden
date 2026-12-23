@@ -22,7 +22,7 @@
     <div class="text">
 
       <h1>Политика конфиденциальности</h1>
-      <p class="stamp">Действует с 22 декабря 2026 года</p>
+      <p class="stamp">Действует с 23 декабря 2026 года</p>
 
       <p>«Полдень» — календарь для Windows. Он хранит данные на вашем компьютере. У приложения нет своего сервера, поэтому разработчик не получает ни ваших событий, ни задач, ни адреса почты.</p>
 
@@ -37,16 +37,16 @@
       <h2>Для чего нужны данные</h2>
       <ul>
         <li>Показывать календари, события и задачи, искать по ним и напоминать о них.</li>
-        <li>Отправлять в Google то, что вы создали, изменили или удалили в календарях и списках Google, в том числе настройки календарей и общего доступа. Вместе с событием уходят служебные пометки «Полдня», например точный цвет, вид события и год рождения. У повторяющихся задач приложение само ставит в Google срок следующего раза. Календари и списки, которые есть только в «Полдне», туда не отправляются.</li>
+        <li>Отправлять в Google то, что вы создали, изменили или удалили в календарях и списках Google, в том числе настройки календарей и общего доступа. То же относится к событиям и задачам, которые меняет ИИ-агент, если вы ему это разрешили. Вместе с событием уходят служебные пометки «Полдня», например точный цвет, вид события и год рождения. У повторяющихся задач приложение само ставит в Google срок следующего раза. Календари и списки, которые есть только в «Полдне», туда не отправляются.</li>
         <li>Находить свободное время для встречи и считать, сколько времени заняли дела. Это считается на вашем компьютере.</li>
         <li>Показывать, какой аккаунт подключён, и не смешивать календари разных аккаунтов.</li>
       </ul>
-      <p>Данные нужны только для работы календаря и задач в самом приложении. Они не продаются и не используются для рекламы. Данные из Google Календаря и Google Задач не идут на разработку, улучшение и обучение моделей искусственного интеллекта.</p>
+      <p>Данные нужны только для функций самого приложения: календаря, задач и, если вы сами его включили, доступа для ИИ-агентов. Они не продаются и не используются для рекламы. Ни приложение, ни его разработчик не используют данные из Google Календаря и Google Задач, чтобы разрабатывать, улучшать или обучать модели искусственного интеллекта, и никому не передают их для этого. Об ИИ-агентах, которых вы подключаете сами, сказано ниже, в разделе «ИИ-агенты».</p>
       <p>При использовании и передаче сведений, полученных через программный интерфейс Google (API), приложение соблюдает правила <a href="https://developers.google.com/terms/api-services-user-data-policy" lang="en">Google API Services User Data Policy</a>, в том числе требования об ограниченном использовании данных (<span lang="en">Limited Use</span>).</p>
 
       <h2>Где хранятся данные и как они защищены</h2>
       <ul>
-        <li>События, задачи, список подключённых календарей, адрес почты и идентификатор аккаунта лежат на вашем компьютере в папке <code>%APPDATA%\Poluden</code>. Её открывает кнопка «Открыть папку» в настройках, в разделе «Данные». Приложение эти файлы не шифрует: их могут прочитать те, кто пользуется вашей учётной записью Windows, и администратор компьютера.</li>
+        <li>События, задачи, список подключённых календарей, адрес почты и идентификатор аккаунта лежат на вашем компьютере в папке <code>%APPDATA%\Poluden</code>. Если ИИ-агенты что-то меняли, там же, в файле <code>state.json</code>, хранится список последних изменений: до тридцати записей с названиями событий и задач. Он остаётся, даже если выключить доступ, удалить сами события или отключить аккаунт Google. Чтобы стереть его, выйдите из приложения и удалите этот файл. Папку открывает кнопка «Открыть папку» в настройках, в разделе «Данные». Приложение эти файлы не шифрует: их могут прочитать те, кто пользуется вашей учётной записью Windows, и администратор компьютера.</li>
         <li>Там же, в папке <code>backups</code>, хранятся десять последних копий. Приложение делает их не чаще раза в день. Если файл с данными повреждался или менялся его формат, прежний файл тоже остаётся в этой папке.</li>
         <li>Данные для входа в аккаунт Google зашифрованы средствами Windows. Пароль от Google приложение не видит: вы вводите его на странице Google в браузере.</li>
         <li>С Google приложение связывается напрямую, по защищённому соединению HTTPS.</li>
@@ -57,23 +57,32 @@
       <p>Разработчик ваших данных не получает. В приложении нет рекламы, и оно не собирает сведений о том, как вы им пользуетесь. Google показывает разработчику только общее число запросов и подключений, без имён и содержимого.</p>
       <p>Данные уходят с компьютера, только когда это следует из ваших действий:</p>
       <ul>
-        <li>в Google, когда вы меняете календари, события или задачи. Гости и люди, которым открыт календарь, увидят эти изменения. Срок повторяющихся задач приложение обновляет само;</li>
+        <li>в Google, когда вы меняете календари, события или задачи или когда события и задачи меняет ИИ-агент, которому вы это разрешили. Гости и люди, которым открыт календарь, увидят эти изменения. Срок повторяющихся задач приложение обновляет само;</li>
         <li>в Google, когда вы ищете свободное время коллег: туда уходят их адреса почты;</li>
         <li>в Яндекс Карты, когда вы нажимаете «Показать на карте»: в браузере откроется страница Яндекса, и он получит текст места встречи;</li>
         <li>в вашу почтовую программу, когда вы нажимаете «Написать гостям»: в черновик попадут адреса гостей, название, время, место и ссылка на встречу;</li>
         <li>на сайт, ссылку на который вы открыли из события;</li>
-        <li>туда, куда вы сами сохранили или отправили файл с событиями.</li>
+        <li>туда, куда вы сами сохранили или отправили файл с событиями;</li>
+        <li>ИИ-агенту, например Claude, если вы сами включили доступ и подключили агента. Подробнее об этом в следующем разделе.</li>
       </ul>
       <p>Если вы добавили календарь по ссылке, приложение раз в час загружает его с указанного вами адреса. Данные Google туда не отправляются.</p>
 
+      <h2>ИИ-агенты</h2>
+      <p>«Полдень» может открыть календарь ИИ-агенту, например Claude. По умолчанию доступ выключен: вы сами включаете его в настройках, в разделе «ИИ-агенты», и сами подключаете агента.</p>
+      <ul>
+        <li><strong>Что сможет агент.</strong> Читать ваши календари и задачи, в том числе полученные из Google, и менять их: добавлять и удалять события и задачи, приглашать гостей и просить Google отправить им письма. Чтобы он мог только читать, выберите в том же разделе «Только смотреть».</li>
+        <li><strong>Кому уйдут данные.</strong> Прочитанное агент передаёт компании, которая его сделала, а если он работает на модели другой компании, то и ей. «Полдень» открывает агенту данные только для того, чтобы он выполнял ваши просьбы. Дальше действуют правила этих компаний, в том числе о том, можно ли обучать модели на ваших данных. Прежде чем подключать агента, прочитайте эти правила и, если нужно, отключите в его настройках обучение на ваших данных.</li>
+        <li><strong>Как закрыть доступ.</strong> Выключить его можно в любой момент в том же разделе настроек. Выйти из приложения мало: пока доступ включён, агент может сам запустить его снова. То, что компании уже получили, выключение не удалит.</li>
+      </ul>
+
       <h2>Сколько хранятся данные и как их удалить</h2>
-      <p>Данные остаются на компьютере, пока вы их не удалите. Удалённые события и задачи ещё 30 дней лежат в корзине приложения, если не очистить её раньше. Всё, что вы удалили или убрали при отключении аккаунта, остаётся и в копиях, пока их не сменят десять более новых. Чтобы стереть копии сразу, удалите файлы из папки <code>backups</code>.</p>
+      <p>Данные остаются на компьютере, пока вы их не удалите. Удалённые события и задачи ещё 30 дней лежат в корзине приложения, если не очистить её раньше. Всё, что вы удалили или убрали при отключении аккаунта, остаётся и в копиях, пока их не сменят десять более новых. Файл, отложенный из-за повреждения или смены формата, например при обновлении до версии 1.4.0, остаётся, пока вы сами его не удалите. Чтобы стереть копии сразу, удалите файлы из папки <code>backups</code>.</p>
       <ul>
         <li><strong>Отключить аккаунт.</strong> В приложении откройте «Настройки», раздел «Google», и в строке «Отключить аккаунт» нажмите «Отключить». Приложение спросит, оставить календари Google как обычные или убрать; с задачами из Google оно поступит так же. Затем оно сотрёт с компьютера данные для входа и попросит Google отозвать доступ.</li>
-        <li><strong>Удалить всё.</strong> Сначала отключите аккаунт. Затем выйдите из приложения: нажмите правой кнопкой на его значок рядом с часами Windows и выберите «Выйти». Если закрыть только окно, приложение может продолжать работать. После этого удалите папку <code>%APPDATA%\Poluden</code> и очистите Корзину Windows.</li>
+        <li><strong>Удалить всё.</strong> Сначала отключите аккаунт и, если включён доступ для ИИ-агентов, выключите его. Затем выйдите из приложения: нажмите правой кнопкой на его значок рядом с часами Windows и выберите «Выйти». Если закрыть только окно, приложение может продолжать работать. После этого удалите папку <code>%APPDATA%\Poluden</code> и очистите Корзину Windows.</li>
         <li><strong>Отозвать доступ в Google.</strong> Это можно сделать в любой момент на странице <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Так стоит поступить, если вы отключали аккаунт без интернета или удалили папку, не отключив его.</li>
       </ul>
-      <p>Календари и задачи в самом Google от этого не изменятся. У разработчика нет копии ваших данных, поэтому просить его об удалении не нужно.</p>
+      <p>Календари и задачи в самом Google от этого не изменятся. Не исчезнет и то, что уже прочитал ИИ-агент: об удалении этих данных просите компанию, которая их получила. У разработчика «Полдня» нет копии ваших данных, поэтому просить его об удалении не нужно.</p>
 
       <h2>Изменения и вопросы</h2>
       <p>Если политика изменится, новая версия появится на этой странице, а дата вверху обновится. Если приложение начнёт использовать данные Google по-другому, оно сначала спросит вашего согласия.</p>
@@ -84,7 +93,7 @@
     <div class="text" id="en" lang="en">
 
       <h2>Privacy policy</h2>
-      <p class="stamp">Effective December 22, 2026</p>
+      <p class="stamp">Effective December 23, 2026</p>
 
       <p>Poluden (<span lang="ru">«Полдень»</span>) is a calendar app for Windows. It keeps your data on your computer. The app has no server of its own, so the developer does not receive your events, tasks or email address. The app's interface is in Russian, so button names below are given in Russian with a translation.</p>
 
@@ -99,16 +108,16 @@
       <h3>How the data is used</h3>
       <ul>
         <li>To show and search your calendars, events and tasks, and to remind you about them.</li>
-        <li>To send to Google what you create, change or delete in your Google calendars and task lists, including calendar and sharing settings. Events carry Poluden's own marks, such as the exact color, event type and birth year. For repeating tasks, the app sets the next due date in Google by itself. Calendars and lists that exist only in Poluden are not sent.</li>
+        <li>To send to Google what you create, change or delete in your Google calendars and task lists, including calendar and sharing settings. The same goes for events and tasks that an AI agent changes, if you allow it to. Events carry Poluden's own marks, such as the exact color, event type and birth year. For repeating tasks, the app sets the next due date in Google by itself. Calendars and lists that exist only in Poluden are not sent.</li>
         <li>To find free time for a meeting and to show how your time was spent. This is calculated on your computer.</li>
         <li>To show which account is connected and to keep calendars of different accounts apart.</li>
       </ul>
-      <p>The data is used only to provide the app's own calendar and task features. It is not sold and is not used for advertising. Data obtained through Google Workspace APIs (Google Calendar and Google Tasks) is not used to develop, improve or train artificial intelligence or machine learning models.</p>
+      <p>The data is used only to provide the app's own features: the calendar, tasks and, if you turn it on yourself, access for AI agents. It is not sold and is not used for advertising. Neither the app nor its developer uses data obtained through Google Workspace APIs (Google Calendar and Google Tasks) to develop, improve or train artificial intelligence or machine learning models, or passes it to anyone for that purpose. AI agents that you connect yourself are covered below, under “AI agents”.</p>
       <p>Poluden's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
       <h3>Where the data is stored and how it is protected</h3>
       <ul>
-        <li>Events, tasks, the list of connected calendars, your email address and account identifier are stored on your computer in <code>%APPDATA%\Poluden</code>. To open this folder, press “<span lang="ru">Открыть папку</span>” (Open folder) under “<span lang="ru">Настройки</span>” (Settings), “<span lang="ru">Данные</span>” (Data). The app does not encrypt these files, so anyone using your Windows account and the computer's administrator can read them.</li>
+        <li>Events, tasks, the list of connected calendars, your email address and account identifier are stored on your computer in <code>%APPDATA%\Poluden</code>. If AI agents have changed anything, a list of their latest changes is kept there too, in the file <code>state.json</code>: up to thirty entries with event and task titles. It stays even if you turn off access, delete the events themselves or disconnect the Google account. To erase it, quit the app and delete this file. To open this folder, press “<span lang="ru">Открыть папку</span>” (Open folder) under “<span lang="ru">Настройки</span>” (Settings), “<span lang="ru">Данные</span>” (Data). The app does not encrypt these files, so anyone using your Windows account and the computer's administrator can read them.</li>
         <li>The <code>backups</code> folder next to them keeps the ten most recent copies. The app makes at most one a day. If the data file was ever damaged or its format changed, the previous file also stays in this folder.</li>
         <li>The data that keeps you signed in to Google is encrypted by Windows. The app never sees your Google password: you enter it on Google's page in your browser.</li>
         <li>The app connects to Google directly over HTTPS.</li>
@@ -119,23 +128,32 @@
       <p>The developer does not receive your data. The app has no ads and does not collect information about how you use it. Google shows the developer only the total number of requests and connections, without names or content.</p>
       <p>Data leaves your computer only as a result of what you do:</p>
       <ul>
-        <li>to Google, when you change calendars, events or tasks. Guests and people you share a calendar with will see those changes. The app updates the due dates of repeating tasks by itself;</li>
+        <li>to Google, when you change calendars, events or tasks, or when an AI agent you have allowed to do so changes events or tasks. Guests and people you share a calendar with will see those changes. The app updates the due dates of repeating tasks by itself;</li>
         <li>to Google, when you look for a time that suits your colleagues: their email addresses are sent there;</li>
         <li>to Yandex Maps, when you press “<span lang="ru">Показать на карте</span>” (Show on map): a Yandex page opens in your browser, and Yandex receives the text of the event location;</li>
         <li>to your mail app, when you press “<span lang="ru">Написать гостям</span>” (Email guests): the draft contains the guests' addresses and the event's title, time, location and meeting link;</li>
         <li>to a website whose link you open from an event;</li>
-        <li>to wherever you save or send a file with your events.</li>
+        <li>to wherever you save or send a file with your events;</li>
+        <li>to an AI agent, such as Claude, if you turn on access and connect the agent yourself. The next section explains this.</li>
       </ul>
       <p>If you add a calendar by link, the app downloads it once an hour from the address you entered. No Google data is sent there.</p>
 
+      <h3>AI agents</h3>
+      <p>Poluden can open your calendar to an AI agent, such as Claude. Access is off by default: you turn it on yourself in the settings, under “<span lang="ru">ИИ-агенты</span>” (AI agents), and connect the agent yourself.</p>
+      <ul>
+        <li><strong>What the agent can do.</strong> Read your calendars and tasks, including those received from Google, and change them: add and delete events and tasks, invite guests and ask Google to email them. To let it only read, choose “<span lang="ru">Только смотреть</span>” (View only) in the same section.</li>
+        <li><strong>Who receives the data.</strong> What the agent reads goes to the company that makes it and, if it runs on another company's model, to that company too. Poluden opens the data to the agent only so that it can do what you ask. From then on those companies' own terms apply, including on whether your data may be used to train AI models. Before you connect an agent, read those terms and, if needed, turn off training on your data in the agent's settings.</li>
+        <li><strong>How to close access.</strong> You can turn it off at any time in the same section of the settings. Quitting the app is not enough: while access is on, the agent can start the app again by itself. Turning access off does not delete what those companies have already received.</li>
+      </ul>
+
       <h3>How long the data is kept and how to delete it</h3>
-      <p>The data stays on your computer until you delete it. Deleted events and tasks stay in the app's trash for 30 more days unless you empty it sooner. Anything you delete, or remove when you disconnect the account, also stays in the backups until ten newer copies replace them. To erase the backups right away, delete the files in the <code>backups</code> folder.</p>
+      <p>The data stays on your computer until you delete it. Deleted events and tasks stay in the app's trash for 30 more days unless you empty it sooner. Anything you delete, or remove when you disconnect the account, also stays in the backups until ten newer copies replace them. A file set aside because of damage or a change of format, for example when updating to version 1.4.0, stays until you delete it yourself. To erase the backups right away, delete the files in the <code>backups</code> folder.</p>
       <ul>
         <li><strong>Disconnect the account.</strong> Open “<span lang="ru">Настройки</span>” (Settings), then “Google”, and press “<span lang="ru">Отключить</span>” (Disconnect) in the “<span lang="ru">Отключить аккаунт</span>” (Disconnect account) row. The app asks whether to keep the Google calendars as ordinary ones or remove them; tasks from Google are treated the same way. It then deletes the sign-in data from your computer and asks Google to revoke access.</li>
-        <li><strong>Delete everything.</strong> Disconnect the account first. Then quit the app: right-click its icon next to the Windows clock and choose “<span lang="ru">Выйти</span>” (Quit). Closing the window may leave the app running. After that, delete the <code>%APPDATA%\Poluden</code> folder and empty the Recycle Bin.</li>
+        <li><strong>Delete everything.</strong> Disconnect the account first and, if access for AI agents is on, turn it off. Then quit the app: right-click its icon next to the Windows clock and choose “<span lang="ru">Выйти</span>” (Quit). Closing the window may leave the app running. After that, delete the <code>%APPDATA%\Poluden</code> folder and empty the Recycle Bin.</li>
         <li><strong>Revoke access in Google.</strong> You can do this at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Do this if you disconnected the account while offline or deleted the folder without disconnecting.</li>
       </ul>
-      <p>None of this changes your calendars and tasks in Google. The developer has no copy of your data, so you do not need to send a deletion request.</p>
+      <p>None of this changes your calendars and tasks in Google. It also does not erase what an AI agent has already read: to have that deleted, ask the company that received it. The developer of Poluden has no copy of your data, so you do not need to send the developer a deletion request.</p>
 
       <h3>Changes and questions</h3>
       <p>If this policy changes, the new version will appear on this page with a new date. If the app starts using Google data in a different way, it will ask for your consent first.</p>
